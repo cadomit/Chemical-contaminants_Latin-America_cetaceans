@@ -32,6 +32,8 @@ In the repository on GitHub, go to **Settings → Pages**. Under *Build and depl
 ```
 ├── README.md
 ├── LICENSE                      CC0 1.0 Universal
+├── methods/
+│   └── search_strategy_and_eligibility.md   Search strings and eligibility criteria
 ├── data/                        Spreadsheet-ready CSV files (UTF-8)
 │   ├── concentrations.csv
 │   ├── studies.csv
@@ -72,6 +74,8 @@ In the repository on GitHub, go to **Settings → Pages**. Under *Build and depl
 - **`author_reported_trends.csv`**: temporal trends stated by the authors within individual studies.
 
 ## Methods (summary)
+
+The verbatim search strings, the hits per query, the record flow, the inclusion and exclusion criteria, the extraction rules and the limitations are documented in [`methods/search_strategy_and_eligibility.md`](methods/search_strategy_and_eligibility.md).
 
 - **Sources:** PubMed, SciSpace and Consensus, searched on 18 November 2026.
 - **Search terms:** cetacean terms (dolphin, whale, porpoise, cetacean, *Sotalia*, *Pontoporia*, *Inia*) combined with contaminant terms (mercury, metals, trace elements, PCB, DDT, organochlorine, PBDE, PFAS, microplastic, PAH, organotin, pharmaceuticals, UV filters, noise, vessel traffic) and the names of Latin American countries. Additional searches targeted global reviews.
